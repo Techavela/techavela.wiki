@@ -619,4 +619,4 @@ Dr. Gavin Woods said this when asked about the inspiration and motivation behind
 Blockchain Coding: Conclusion
 We've only covered four languages for blockchain coding in this post, which are used in the development of blockchain and its surrounding industries. In reality, there are many more languages available to you (Java, Go). If you're a coder, your prospects for success are virtually limitless. The future for you as a programmer is virtually unlimited as the world begins to realize the benefits of decentralization. We hope you've enjoyed this blockchain coding tutorial, if you have any other suggestions for future posts, please leave us a comment below!
 
-Thanks for reading. Please feel free to take a look at our Blockchain courses here at BitDegree . You can also check out our other articles on Medium and on our site [techavela.com](https://techavela.com/)
+Thanks for reading. Please feel free to take a look at our Blockchain courses here at BitDegree . You can also check out our other articles on Medium and on our site [Runway.bz](https://runway.bz/)
