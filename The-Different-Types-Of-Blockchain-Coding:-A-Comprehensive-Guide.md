@@ -47,7 +47,7 @@ So, why do people continue to use C++ for coding? Surely there are now more glam
 Feature #1: Memory Control
 Not only should blockchains be secure fortresses, but they also need to have efficient resource management. A blockchain is designed to interact with a lot of untrustworthy endpoints while still providing prompt service to all nodes.
 
-The speed and efficiency of a bitcoin-based business are directly related to the rapid and efficient service provided by its suppliers. Keep in mind that they are all based on the principle of "consensus," which necessitates that all nodes on the network accept and reject identical blocks. C++ provides this functionality to its users.
+The speed and efficiency of a [bitcoin-based business](https://techavela.com/best-mining-gpu-2021-the-best-graphics-card-to-mine-bitcoin-and-ethereum/) are directly related to the rapid and efficient service provided by its suppliers. Keep in mind that they are all based on the principle of "consensus," which necessitates that all nodes on the network accept and reject identical blocks. C++ provides this functionality to its users.
 
 Feature #2: Threading
 As we've previously stated, one of the main issues with blockchain programming is integrating tasks that parallelize well and those that don't. nMost languages are specialized in one area, but C++'s threading capability is capable enough to handle both parallel and non-parallel operations. A thread is a sequence of instructions that can be carried out simultaneously
@@ -619,4 +619,4 @@ Dr. Gavin Woods said this when asked about the inspiration and motivation behind
 Blockchain Coding: Conclusion
 We've only covered four languages for blockchain coding in this post, which are used in the development of blockchain and its surrounding industries. In reality, there are many more languages available to you (Java, Go). If you're a coder, your prospects for success are virtually limitless. The future for you as a programmer is virtually unlimited as the world begins to realize the benefits of decentralization. We hope you've enjoyed this blockchain coding tutorial, if you have any other suggestions for future posts, please leave us a comment below!
 
-Thanks for reading. Please feel free to take a look at our Blockchain courses here at BitDegree . You can also check out our other articles on Medium and on our site [Runway.bz](https://runway.bz/)
+Thanks for reading. Please feel free to take a look at our Blockchain courses here at BitDegree . You can also check out our other articles on Medium and on our site [Techavela](https://techavela.com/)
