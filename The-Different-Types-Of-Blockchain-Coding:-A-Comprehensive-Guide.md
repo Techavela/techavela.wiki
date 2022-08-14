@@ -42,15 +42,15 @@ return 0;
 }
 This code will print” Hello World!”
 
-So, why do people continue to use C++ for coding? Surely there are now more glamorous languages available; why do people still prefer C++? Why is the bitcoin blockchain written in C++? (Peter Wiulle and David Schwartz, thank you for this explanation).
+So, why do people continue to use C++ for coding? Surely there are now more glamorous languages available; why do people still prefer C++? Why is the bitcoin blockchain written in C++? Peter Wille and David Schwartz, thank you for this explanation.
 
 Feature #1: Memory Control
 Not only should blockchains be secure fortresses, but they also need to have efficient resource management. A blockchain is designed to interact with a lot of untrustworthy endpoints while still providing prompt service to all nodes.
 
-The speed and efficiency of a [bitcoin-based business](https://techavela.com/best-mining-gpu-2021-the-best-graphics-card-to-mine-bitcoin-and-ethereum/) are directly related to the rapid and efficient service provided by its suppliers. Keep in mind that they are all based on the principle of "consensus," which necessitates that all nodes on the network accept and reject identical blocks. C++ provides this functionality to its users.
+The speed and efficiency of a [bitcoin-based business](https://techavela.com/best-mining-gpu-2022/) are directly related to the rapid and efficient service provided by its suppliers. Keep in mind that they are all based on the principle of "consensus," which necessitates that all nodes on the network accept and reject identical blocks. C++ provides this functionality to its users.
 
 Feature #2: Threading
-As we've previously stated, one of the main issues with blockchain programming is integrating tasks that parallelize well and those that don't. nMost languages are specialized in one area, but C++'s threading capability is capable enough to handle both parallel and non-parallel operations. A thread is a sequence of instructions that can be carried out simultaneously
+As we've previously stated, one of the main issues with blockchain programming is integrating tasks that parallelize well and those that don't. Most languages are specialized in one area, but C++'s threading capability is capable enough to handle both parallel and non-parallel operations. A thread is a sequence of instructions that can be carried out simultaneously
 
 Feature #3: Move Semantics
 One of the most interesting aspects of C++ is move semantics. Move semantics provides a way for the contents to be moved between objects rather than be copied outright. Let’s check out the differences between copy semantics and move semantics. (Following data are taken from Peter Alexander’s answer in “Stackoverflow”).
@@ -126,7 +126,7 @@ int main()
 
 {
 
-A obj1 //making one object of the class A
+An obj1 //making one object of class A
 
 //now we are going to call the functions
 
@@ -172,10 +172,10 @@ Let's suppose we want to create a basic blockchain in Javascript. Before we do s
 
 One of the most fascinating properties of cryptographic hash functions is that if you even change the input by a little bit, it can greatly affect the output hash.
 
-[So, how does this affect the blockchain?](https://techavela.com/category/tech-gears/)
+[So, how does this affect the blockchain?](https://techavela.com/best-mining-motherboards-for-2022/)
 Each block is connected to the one before it through the hash pointer. If someone tampered with data in a block, for example, they would have a big impact on the chain since each block is linked to the next (since all blocks are connected). This would cause the chain to freeze, which is an impossibility, therefore the blocks remain unchanged.
 
-So, how do we make a block? What does a simple block consist of? In our simple cryptocoin that we are going to make (Let’s call it “BlockGeeksCoin”), each block will have the following pieces of information:
+So, how do we make a block? What does a simple block consist of? In our simple crypto coin that we are going to make (Let’s call it “BlockGeeksCoin”), each block will have the following pieces of information:
 
 Index: To know the block number.
 Timestamp: To know the time of creation.
@@ -185,7 +185,7 @@ Hash: The Hash of the current block.
 Before we continue. You need to understand certain terms that we are going to use in our program:
 
 this: The “this” keyword is invoked inside a function and enables you to access the values inside a specific object that calls that particular function.
-Constructor: A constructor is a special function which can help create and initialize an object within a class. Each class is restricted to only one constructor.
+Constructor: A constructor is a special function that can help create and initialize an object within a class. Each class is restricted to only one constructor.
 Now that that’s done, let’s start making our block.
 
 Creating the Block
@@ -222,11 +222,11 @@ return SHA256(this.index + this.previousHash + this.timestamp + JSON.stringify(t
 
 }
 Code Analysis
-This is the block's outbound side. Because JavaScript does not include the sha256 hash function, we called the crypto-js library in line 1. We next invoked a constructor inside the class to request objects with specific values. The calculateHash() method is something you're probably looking at. Let's have a look at what it's doing
+This is the block's outbound side. Because JavaScript does not include the sha256 hash function, we called the crypto-js library in line 1. We next invoked a constructor inside the class to request objects with specific values. The calculate hash() method is something you're probably looking at. Let's have a look at what it's doing
 
 Ok, so we have the block ready and good to go. Now let’s connect the blocks together into a blockchain.
 
-Creating the blockchain
+Creating the Blockchain
 class Blockchain
 
 {
@@ -305,7 +305,7 @@ return true;
 
 }
 Code Analysis
-Ok, so a lot of things are going on in the chain above, let’s break it down to sections.
+Ok, so a lot of things are going on in the chain above, let’s break it down into sections.
 
 Section 1: The Genesis Block
 What is the genesis block?
@@ -346,18 +346,18 @@ newBlock.hash = newBlock.calculateHash();
 this.chain.push(newBlock); 
 
 }
-So, what's going on here? How are we putting the blocks together? How are we checking to see if the supplied block is valid or not?  nDo you recall the contents of a block? A block has to have the hash of the prior block, right? So all we have to do now is compare the new block's previous
+So, what's going on here? How are we putting the blocks together? How are we checking to see if the supplied block is valid or not?  Do you recall the contents of a block? A block has to have the hash of the prior block, right? So all we have to do now is compare the new block's previous
 
 Blockchain Coding: The Many different Languages You Need!
 
 Image Courtesy: Lauri Hartikka medium article
 
-If these two values match, then this means that the new block is legit and it gets added to the blockchain.
+If these two values match, then this means that the new block is legit and gets added to the blockchain.
 
 Section 3: Validating the Chain
 Now, we need to check that nobody has been messing with our blockchain and that everything is stable.
 
-We are using the “for” loop to go from block 1 to the last block. Genesis block is block 0.
+We are using the “for” loop to go from block 1 to the last block. The genesis block is block 0.
 
 for (let i = 1; i < this.chain.length; i++)
 
@@ -368,7 +368,7 @@ const currentBlock = this.chain[i];
 const previousBlock = this.chain[i - 1]; 
 
 
-In this part of the code we are defining two terms, current block and previous block.  And now we are simply going to find the hash of these two values.
+In this part of the code, we are defining two terms, current block, and previous block.  And now we are simply going to find the hash of these two values.
 
 if (currentBlock.hash !== currentBlock.calculateHash()) { 
 
@@ -389,7 +389,7 @@ return false;
 return true; 
 
 } 
-If the “previousHash” of the current block is not equal to the “Hash” of the previous block, then this function will return False, else it will return True.
+If the “previous hash” of the current block is not equal to the “Hash” of the previous block, then this function will return False, else it will return True.
 
 Using the blockchain
 Now, we are going to finally use the blockchain to create our BlockGeeksCoin.
@@ -434,7 +434,7 @@ So, let’s up the ante. How are we going to program an entire blockchain using 
 Creating the block
 Firstly, let’s make our block:
 
-import hashlib as hasher
+import hashlib as a hasher
 
 class Block:
   def __init__(self, index, timestamp, data, previous_hash):
@@ -453,7 +453,7 @@ class Block:
     return sha.hexdigest()
 Code Analysis
 
-We are starting off by importing the hash library to use the SHA 256 hash finctions (quite like Javascript).
+We are starting off by importing the hash library to use the SHA 256 hash functions (quite like Javascript).
 
 Just like before, the block has the same value:
 
@@ -467,12 +467,12 @@ Once against, we are filling up the hash values via a function, same as before.
 Creating the genesis block
 
 Now, let’s create the Genesis block:
-import datetime as date
+import DateTime as date
 
 def create_genesis_block():
 return Block(0, date.datetime.now(), “Genesis Block”, “0”)
 Code Analysis
-We've imported the datetime to use as the timestamp. We simply generated the genesis block and supplied it some data. Because it is unrelated to any other block, the previous hash value was "0."
+We've imported the DateTime to use as the timestamp. We simply generated the genesis block and supplied it with some data. Because it is unrelated to any other block, the previous hash value was "0."
 
 def next_block(last_block):
   this_index = last_block.index + 1
@@ -490,11 +490,11 @@ The timestamp is the current date and time.
 
 The data of the block is a simple message: “Hey! I’m block <index number>”.
 
-Hash we are calculating using the function we definted earlier.
+Hash we are calculating using the function we defined earlier.
 
 And ultimately, we are returning all these values to the block.
 
-Creating the blockchain
+Creating the Blockchain
 
 Finally, let’s create the blockchain.
 
@@ -518,18 +518,18 @@ Then we determine how many blocks to add, in this example we are going with 15.
 
 So we are running a loop that goes till 15 and adds each and every block to the blockchain. At the end of the look, we are printing which number block has been added to the blockchain via showing their index number. Plus, we are printing the Hash as well.
 
-Obviously in both this and the javascript you could add more complicated features like Proof Of Work. If you want to learn how to implement that then it is highly recommended to go through Gerald Nash’s article. But for now, you at least know how to create a simple blockchain in Python.
+Obviously, in both this and the javascript, you could add more complicated features like Proof Of Work. If you want to learn how to implement that then it is highly recommended to go through Gerald Nash’s article. But for now, you at least know how to create a simple blockchain in Python.
 
 Language #4: Solidity
-Finally, we come to Solidity. Learning Solidity is a must for anybody who wants to create DAPPs (Decentralized Applications) or get involved in the ICO game. We already have a detailed tutorial on it, which you may check out here. However, we're going to give you a quick rundown in this section. To understand Solidity, you must first understand how Ethereum works. In a nutshell, Ethereum is a blockchain based platform that uses smart contracts to create decentralized apps.
+Finally, we come to Solidity. Learning Solidity is a must for anybody who wants to create DAPPs (Decentralized Applications) or get involved in the ICO game. We already have a detailed tutorial on it, which you may check out here. However, we're going to give you a quick rundown in this section. To understand Solidity, you must first understand how Ethereum works. In a nutshell, Ethereum is a blockchain-based platform that uses smart contracts to create decentralized apps.
 
-Solidity is a purposefully minimalized, loosely typed language with a syntax that is similar to ECMAScript (Javascript). There are a few things to keep in mind from the Ethereum Design Rationale paper, namely that we're working within a stack-and-memory model with a 32-byte instruction word size, and the EVM (E sewhere V alue M odule) which is the...uh...Ethereum Virtual Machine, the part that actually does the heavy lifting. It has its own bytecode format and machines exist to perform operations on that bytecode.
+Solidity is a purposefully minimalized, loosely typed language with a syntax that is similar to ECMAScript (Javascript). There are a few things to keep in mind from the Ethereum Design Rationale paper, namely that we're working within a stack-and-memory model with a 32-byte instruction word size, and the EVM (Elsewhere Value Module) which is the...uh...Ethereum Virtual Machine is the part that actually does the heavy lifting. It has its own bytecode format and machines exist to perform operations on that bytecode.
 
 # Global Variables
 
 contract mortal { /* Define variable owner of the type address*/ 
 
-Before we go further, let's look at a simple Solidity contract example. (Code from github)
+Before we go further, let's look at a simple Solidity contract example. (Code from Github)
 
 Let’s run a simple while loop in solidity:
 
@@ -604,7 +604,7 @@ while(x < integers.length) {
 integers[x] = x;
 x++;
 }
-Remember, we have already assigned a value of “0” to the integer x. The while loop goes from 0 to integers.length. Integers.length is a function that returns the max capacity of the array. So, if we decided that an array will have 10 integers, arrayname.length will return a value of 10. In the loop above, the value of x goes from 0 – 9 (<10) and assigns the value of itself to the integers array as well. So, at the end of the loop, integers will have the following value:
+Remember, we have already assigned a value of “0” to the integer x. The while loop goes from 0 to integers. length. Integers. length is a function that returns the max capacity of the array. So, if we decided that an array will have 10 integers, array name. length will return a value of 10. In the loop above, the value of x goes from 0 – 9 (<10) and assigns the value of itself to the integers array as well. So, at the end of the loop, integers will have the following value:
 
 0,1,2,3,4,5,6,7,8,9.
 
@@ -616,7 +616,7 @@ Dr. Gavin Woods said this when asked about the inspiration and motivation behind
 
 “In the later era, we worked on functionality modifiers together; this allows characteristics defined as part of a function signature to modify the apparent function body. It's a phrase that fits right into the contract-oriented programming niche because it is so declarative.”
 
-Blockchain Coding: Conclusion
+### **Blockchain Coding: Conclusion**
 We've only covered four languages for blockchain coding in this post, which are used in the development of blockchain and its surrounding industries. In reality, there are many more languages available to you (Java, Go). If you're a coder, your prospects for success are virtually limitless. The future for you as a programmer is virtually unlimited as the world begins to realize the benefits of decentralization. We hope you've enjoyed this blockchain coding tutorial, if you have any other suggestions for future posts, please leave us a comment below!
 
-Thanks for reading. Please feel free to take a look at our Blockchain courses here at BitDegree . You can also check out our other articles on Medium and on our site [Techavela](https://techavela.com/)
+Thanks for reading. Please feel free to take a look at our Blockchain courses here at BitDegree. You can also check out our other articles on Medium and on our site [Techavela](https://techavela.com/)
